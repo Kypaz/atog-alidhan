@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quêtes après le niveau 50</title>
+<meta name="claude:search" content="Guide des quêtes du jeu en ligne Alidhan après le niveau 50, en partant de Merulik : ordre conseillé par tournée (Merulik, Forêt de Broquir Sud, Grimlo, niveau 70 à 100), objets à apporter, récompenses, bons choix et pièges, farms à grouper, quêtes à sauter. Cases à cocher pour suivre sa progression.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Alegreya+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141831);--band:light-dark(#161a33,#0d1024);--bandink:#eef0ff;--panel:light-dark(#f3f4fb,#1d2244);--line:light-dark(#d9dcef,#2e3566);--ink:light-dark(#161a33,#eef0ff);--mut:light-dark(#5a5f80,#a3a8cc);--hot:light-dark(#d9402f,#ff6b5a);--sup:light-dark(#3f55c9,#8fa3ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.1;margin:0}
+h1{font-size:clamp(32px,6vw,52px)}h2{font-size:clamp(24px,3.6vw,32px);margin:0 0 6px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+header{background:var(--band);color:var(--bandink);padding:28px 0 0}
+header p{margin:10px 0 0;max-width:70ch;color:#c9cdf0}
+nav{display:flex;gap:6px;margin-top:22px;overflow-x:auto}
+nav a{flex:none;color:#c9cdf0;text-decoration:none;font:20px Marcellus,serif;padding:12px 18px;min-height:44px;border-radius:10px 10px 0 0}
+nav a[aria-current]{background:var(--bg);color:var(--ink)}
+nav a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+section{padding:30px 0 8px}
+.verdict{font-size:clamp(19px,2.4vw,23px);max-width:62ch;margin:0 0 4px}
+.verdict b{color:var(--hot)}
+.sub{color:var(--mut);margin:0 0 16px;max-width:75ch}
+.kit{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:12px}
+.slot{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:grid;gap:10px;align-content:start}
+.slot h3{font-size:20px}
+.pick{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;align-items:start}
+.pick .lab{grid-column:1/-1;font-size:13px;font-weight:700;color:var(--mut)}
+.ico{float:inline-start;width:40px;height:40px;object-fit:contain;margin:0 10px 4px 0;image-rendering:pixelated}
+.pick b{display:block;font-size:17px;line-height:1.25}
+.pick small{display:block;color:var(--mut);font-size:14px;line-height:1.35}
+.note{display:inline-grid;place-items:center;min-width:46px;height:46px;border-radius:12px;font:800 20px "Alegreya Sans";background:var(--line);color:var(--ink)}
+.note.n1{background:var(--hot);color:#fff}.note.n2{background:var(--sup);color:#fff}.note.n0{background:transparent;border:2px dashed var(--line);color:var(--mut);font-size:15px}
+.pick.keep{border-top:1px solid var(--line);padding-top:10px}
+.strong{font-size:14px;color:var(--mut);border-top:1px solid var(--line);padding-top:8px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:var(--mut);margin:14px 0 0}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px}
+.tools{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin:0 0 12px}
+select{font:inherit;font-size:16px;min-height:44px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink)}
+label.ck{display:flex;gap:8px;align-items:center;min-height:44px;cursor:pointer}
+label.ck input{width:20px;height:20px;accent-color:var(--hot)}
+table{border-collapse:collapse;width:100%}
+th{text-align:start;font-size:13px;color:var(--mut);font-weight:700;padding:8px;border-bottom:2px solid var(--line)}
+td{padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+td .note{min-width:40px;height:36px;font-size:17px;border-radius:10px}
+td small{display:block;color:var(--mut);font-size:13.5px}
+.tag{display:inline-block;font-size:12.5px;font-weight:700;padding:1px 8px;border-radius:999px;border:1px solid currentColor;margin:2px 4px 0 0;white-space:nowrap}
+.t-camp{color:var(--hot)}.t-ver{color:var(--sup)}.t-mut{color:var(--mut)}
+.dim td{opacity:.6}
+.camps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px;align-items:start}
+.camps p{margin:0 0 12px;max-width:65ch}
+.cbar{display:grid;gap:6px}
+.crow{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:10px;align-items:center;font-size:15px}
+.crow span{display:block;height:26px;border-radius:6px;background:var(--line);position:relative}
+.crow span i{position:absolute;inset:0 auto 0 0;border-radius:6px;background:var(--sup)}
+.crow span i.h{background:var(--hot)}
+.crow em{font-style:normal;font-size:13px;color:var(--mut)}
+ul.lim{margin:0;padding-left:20px;max-width:75ch}ul.lim li{margin:0 0 6px}
+footer{margin-top:30px;padding:22px 0 40px;background:var(--band);color:#c9cdf0;font-size:14px}
+.scroll{overflow-x:auto}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}.stack tr{border-bottom:1px solid var(--line)}}
+label.pv{display:flex;gap:10px;align-items:flex-start;margin:0 0 16px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;max-width:760px}label.pv input{margin-top:4px;accent-color:var(--hot)}
+.btn{font:inherit;font-size:15px;font-weight:700;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--sup);background:var(--sup);color:#fff;cursor:pointer}.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.cmp input{font:inherit;font-size:15px;width:100%;min-width:200px;min-height:40px;padding:0 10px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink)}
+.cmp input.bad{border-color:var(--hot)}.cmp td small{margin-top:2px}
+.up{color:light-dark(#1d7a3a,#5fd38a);font-weight:700}.down{color:var(--hot);font-weight:700}
+#cmp-st td:not(:first-child),#cmp-st th:not(:first-child){text-align:end;font-variant-numeric:tabular-nums}
+
+.q td:first-child{width:56px}.q input{width:22px;height:22px;accent-color:var(--hot)}
+.q td:nth-child(2) b{display:block;font-size:17px;line-height:1.25}
+.q tr.ok td{opacity:.45}.q tr.ok td:first-child{opacity:1}
+.q td:nth-child(3),.q td:nth-child(4),.q td:nth-child(5){font-size:15px}
+.prog{font-size:15px;color:var(--mut);margin:6px 0 0}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>Les quêtes après le niveau 50</h1>
+<p>L'ordre conseillé en partant de Merulik, pour un personnage autour du niveau 84 : ce qui vaut le détour, ce qui se farme ensemble, les pièges. Coche ce que tu as fait, la page s'en souvient.</p>
+<nav aria-label="Pages"><a href="./">Stuff renta</a><a href="quetes.html" aria-current="page">Quêtes</a></nav>
+</div></header>
+<main class="wrap">
+<section>
+<p class="verdict">À ton niveau, cinq quêtes valent vraiment le détour : <b>Le morceau de machin</b> (+50 de vitalité), <b>Noir et blanc</b>, le <b>Concours de chasse de Grimlo</b> (une semaine de premium), <b>Hache volée</b> (Œil de Dragon) et l'allégeance jusqu'à l'<b>Insigne du conscrit</b>. Le reste se fait pour l'XP, en groupant les farms.</p>
+<p class="prog" id="prog"></p>
+</section>
+<section><h2>Autour de Merulik</h2><p class="sub">Tout est à 1 ou 2 passages. Prends Pénurie de fer et le Pendentif en passant, ils s&#x27;étirent sur plusieurs cartes.</p><table class="stack q"><thead><tr><th>Fait</th><th>Quête</th><th>À apporter</th><th>Récompense</th><th>Le bon choix</th></tr></thead><tbody><tr id="noel"><td data-l="Fait"><input type="checkbox" class="done" data-k="noel" aria-label="Le Noël d&#x27;une nouvelle ère faite"></td><td data-l="Quête"><b>1. Le Noël d&#x27;une nouvelle ère</b><small>niv. 40 · Zephyrion, place de Merulik · sur place</small><span class="tag t-camp">événement</span></td><td data-l="À apporter"><b>Moine</b> : 15 pommes de pin, 5 sucres d'orge, 3 brins de houx (houx sur les chamallas de la Vallée de Ceth ; pommes de pin et sucres d'orge : lieu pas encore trouvé). <b>Magicien</b> : 15 bougies et 3 nœuds de sapin (chamallas, Clairière de Merulik). <b>Archer</b> : boules et étoile de sapin (sangliers, Forêt de Merulik). <b>Guerrier</b> : 18 paquets cadeaux et 3 couronnes de houx (Ruines de Borgovil).</td><td data-l="Récompense">7 500 XP, Cape et Bonnet de Noël décorés, une médaille</td><td data-l="Le bon choix">Événement : jusqu&#x27;au 10 janvier 2027. À faire en premier.</td></tr><tr id="fer"><td data-l="Fait"><input type="checkbox" class="done" data-k="fer" aria-label="Pénurie de fer faite"></td><td data-l="Quête"><b>2. Pénurie de fer</b><small>niv. 40 (60 puis 70 pour la suite) · Lhysern McCallum Jr., auberge de Merulik (Case de Merulik) · 1 passage depuis Merulik</small></td><td data-l="À apporter">Une lettre pour Glator (Camp de mineurs, 2 passages), puis pour Rumas (Comptoir de la Hanse, 4 passages). Au niveau 70 : la pioche de Birduck, 10 000 PO. Tuer le Chef gobelin de la Grotte maudite pour la clé de la Grotte secrète.</td><td data-l="Récompense">12 000 XP, Anneau de fer forgé niv. 60 de ta classe (Moine : PM 14, C 12)</td><td data-l="Le bon choix">Ne lance jamais « Le faussaire » tant qu&#x27;elle est en cours : Lhysern resterait bloqué.</td></tr><tr id="golia"><td data-l="Fait"><input type="checkbox" class="done" data-k="golia" aria-label="La puissance cachée, puis La vengeance de Golia faite"></td><td data-l="Quête"><b>3. La puissance cachée, puis La vengeance de Golia</b><small>niv. 40 · Manashama, Merulik · sur place</small><span class="tag t-mut">surtout de l'XP</span></td><td data-l="À apporter">5 feuilles de chamalla rouge, 5 vertes, 10 mâchoires d'esprit, 10 crânes de sanglier (tout à la Forêt de Broquir Sud). Puis la tête de Gomina (Ruines de Borgovil).</td><td data-l="Récompense">9 000 XP en tout, une arme niv. 40 de ta classe</td><td data-l="Le bon choix">L&#x27;arme ne te sert plus : ne la fais que si tu farmes Broquir Sud de toute façon.</td></tr><tr id="pendentif"><td data-l="Fait"><input type="checkbox" class="done" data-k="pendentif" aria-label="À la recherche du Pendentif perdu faite"></td><td data-l="Quête"><b>4. À la recherche du Pendentif perdu</b><small>niv. 40 · Petite fille, Ruines de Borgovil · 1 passage depuis Merulik</small></td><td data-l="À apporter">35 minerais d'or (fourmis dorées), 10 viandes fraîches (gobelins des cavernes), 1 mélasse de chamalla (recette d'alchimiste de Serenne Kaunt). Racis (Forêt sombre de Rommor) remet le pendentif.</td><td data-l="Récompense">8 000 XP, +80 points d&#x27;honneur</td><td data-l="Le bon choix">Refuser de l&#x27;aider coûte 50 points d&#x27;honneur : ne lui parle pas si tu ne la fais pas.</td></tr></tbody></table></section><section><h2>Forêt de Broquir Sud</h2><p class="sub">3 passages. Un seul aller : 60 crânes et 30 hures de sanglier, plus les feuilles et mâchoires de Golia.</p><table class="stack q"><thead><tr><th>Fait</th><th>Quête</th><th>À apporter</th><th>Récompense</th><th>Le bon choix</th></tr></thead><tbody><tr id="artiste"><td data-l="Fait"><input type="checkbox" class="done" data-k="artiste" aria-label="Un artiste incompris faite"></td><td data-l="Quête"><b>5. Un artiste incompris</b><small>niv. 40 · Thalos le marchand, Forêt de Broquir Sud · 3 passages depuis Merulik</small></td><td data-l="À apporter">50 crânes de sanglier</td><td data-l="Récompense">5 500 XP, 4 000 PO, Masque de cochon niv. 36</td><td data-l="Le bon choix">Farme 60 crânes d&#x27;un coup : 10 de plus servent à La puissance cachée.</td></tr><tr id="allegeance"><td data-l="Fait"><input type="checkbox" class="done" data-k="allegeance" aria-label="Allégeance à ton camp faite"></td><td data-l="Quête"><b>6. Allégeance à ton camp</b><small>niv. 40 · Galoregor (Nedmor), Kaldrass (Fuisserage) ou Zélandra (Cyrosh)</small></td><td data-l="À apporter">20 feuilles de chamalla rouge (Royalistes), 20 hures (Exilés) ou 20 mâchoires d'esprit (Cartel), puis 20 kills à honneur</td><td data-l="Récompense">8 000 XP, 500 PA, 1 000 PM, un skin de couleur</td><td data-l="Le bon choix">Pas encore définitive : on peut changer de camp jusqu&#x27;à « Libérons-nous du pouvoir ».</td></tr></tbody></table></section><section><h2>Grimlo</h2><p class="sub">3 à 12 passages, mais tout se farme dans les mêmes grottes. Lance les quêtes d&#x27;abord, chasse ensuite : deux d&#x27;entre elles effacent ce que tu as déjà dans ton sac.</p><table class="stack q"><thead><tr><th>Fait</th><th>Quête</th><th>À apporter</th><th>Récompense</th><th>Le bon choix</th></tr></thead><tbody><tr id="machin"><td data-l="Fait"><input type="checkbox" class="done" data-k="machin" aria-label="Le morceau de machin faite"></td><td data-l="Quête"><b>7. Le morceau de machin</b><small>niv. 60 · Alkadron, Forêt enchantée · 3 passages depuis Merulik</small><span class="tag t-camp">vaut le détour</span></td><td data-l="À apporter">1 morceau de machin (araignées filsang : Forêt enchantée, Marais enchanté, Marais oublié)</td><td data-l="Récompense">Skin de grenouille « Aura de machin », +50 de vitalité. XP au hasard : 5 000, 10 000, 25 000 ou 55 000.</td><td data-l="Le bon choix">Lance-la avant de chasser : les morceaux déjà dans ton sac sont supprimés.</td></tr><tr id="concours"><td data-l="Fait"><input type="checkbox" class="done" data-k="concours" aria-label="Concours de chasse : Grimlo faite"></td><td data-l="Quête"><b>8. Concours de chasse : Grimlo</b><small>niv. 70 · Ratheret, Ruines dévastées · 7 passages depuis Merulik</small><span class="tag t-camp">vaut le détour</span></td><td data-l="À apporter">200 Kuo-Toa, 300 gobelins des cavernes, 400 araignées filsang, dans cet ordre</td><td data-l="Récompense">30 000 XP et une semaine d&#x27;abonnement premium</td><td data-l="Le bon choix">Prends-la avant tes farms de Grimlo pour que les monstres tués comptent.</td></tr><tr id="affame"><td data-l="Fait"><input type="checkbox" class="done" data-k="affame" aria-label="L&#x27;affamé faite"></td><td data-l="Quête"><b>9. L&#x27;affamé</b><small>niv. 60 · Fragmard, Grotte inondée · 9 passages depuis Merulik</small></td><td data-l="À apporter">35 viandes fraîches (gobelins des cavernes), 1 plume de coq (coq sauvage), 1 gâteau sucré (zombie gourmand, Ancienne mine)</td><td data-l="Récompense">10 000 XP</td><td data-l="Le bon choix">Parle-lui sans aucun de ces objets sur toi : il les prend.</td></tr><tr id="charite"><td data-l="Fait"><input type="checkbox" class="done" data-k="charite" aria-label="Charité contre légende faite"></td><td data-l="Quête"><b>10. Charité contre légende</b><small>niv. 60 · HildesWinth, Caverne légendaire · 5 passages depuis Merulik</small></td><td data-l="À apporter">1 000 PO, 30 hures de sanglier, 79 minerais d'or (fourmis dorées)</td><td data-l="Récompense">Ouvre « Noir et blanc »</td><td data-l="Le bon choix">Accepte de l&#x27;aider (1 000 PO). Refuser coûte 3 000 PO, une double hache et 5 viandes fraîches.</td></tr><tr id="noir"><td data-l="Fait"><input type="checkbox" class="done" data-k="noir" aria-label="Noir et blanc faite"></td><td data-l="Quête"><b>11. Noir et blanc</b><small>niv. 70 · Ohrmazd, le garde blanc, Caverne légendaire · 5 passages depuis Merulik</small><span class="tag t-camp">vaut le détour</span></td><td data-l="À apporter">Rien</td><td data-l="Récompense">Coffre de gauche : 30 potions de vie majeures, 100 PA. Coffre de droite : 30 doses emblématiques, 7 000 XP. Dans les deux cas : 4 000 XP, 7 000 PO, 300 PM, +30 honneur, 2 élixirs bienfaiteurs (2 500 PV).</td><td data-l="Le bon choix">Parle seulement au garde blanc et réponds « Le prix d&#x27;une vie est plus important qu&#x27;un trésor, si grand soit-il ! ». Un seul coffre s&#x27;ouvre.</td></tr></tbody></table></section><section><h2>Niveau 70 à 100</h2><p class="sub">Ce qui reste à ton niveau. Les deux dernières n&#x27;ont pas de déroulé connu.</p><table class="stack q"><thead><tr><th>Fait</th><th>Quête</th><th>À apporter</th><th>Récompense</th><th>Le bon choix</th></tr></thead><tbody><tr id="liberte"><td data-l="Fait"><input type="checkbox" class="done" data-k="liberte" aria-label="Combattre pour la liberté faite"></td><td data-l="Quête"><b>12. Combattre pour la liberté</b><small>niv. 70 · Recruteur de ton camp : Sheldor Sterling (Royalistes), Toriel Synlhar (Exilés), Ristink Mc Farlane (Cartel)</small><span class="tag t-camp">vaut le détour</span></td><td data-l="À apporter">Les cœurs des gardiens ennemis demandés</td><td data-l="Récompense">Finalise l&#x27;allégeance, permet de porter l&#x27;Insigne du conscrit (15 000 PO en capitale)</td><td data-l="Le bon choix">Il faut aller chez les gardiens des autres camps : en groupe.</td></tr><tr id="pouvoir"><td data-l="Fait"><input type="checkbox" class="done" data-k="pouvoir" aria-label="Libérons-nous du pouvoir faite"></td><td data-l="Quête"><b>13. Libérons-nous du pouvoir</b><small>niv. 70 · Alyos (Phyléas), Takrech (Rhogan) ou Masthinas (Lyberthas)</small></td><td data-l="À apporter">Avoir fini l'allégeance</td><td data-l="Récompense">Finalisation de l&#x27;allégeance</td><td data-l="Le bon choix">Ce choix ne s&#x27;annule qu&#x27;à la prochaine renaissance.</td></tr><tr id="kobold"><td data-l="Fait"><input type="checkbox" class="done" data-k="kobold" aria-label="Hache volée, Kobold dépité faite"></td><td data-l="Quête"><b>14. Hache volée, Kobold dépité</b><small>niv. 70 à 100 · Gonk : Archalan, les apprentis armurier et poissonnier, Raymond au cimetière</small><span class="tag t-camp">vaut le détour</span></td><td data-l="À apporter">6 flacons de cervoise, une mèche de cheveux, une potion étrange, un anti-poison</td><td data-l="Récompense">Œil de Dragon niv. 90 (PP 18, P 22, E 5), d&#x27;après un joueur</td><td data-l="Le bon choix">Très bon pour un Guerrier ou un Archer. Tu as oublié l&#x27;arme à rapporter ? Raymond te la redit.</td></tr><tr id="calice"><td data-l="Fait"><input type="checkbox" class="done" data-k="calice" aria-label="Le Calice des Titans faite"></td><td data-l="Quête"><b>15. Le Calice des Titans</b><small>niv. 40, mais l&#x27;ours est sur une carte niv. 120 · Daisos, Étang de Béral · 2 passages depuis Merulik</small></td><td data-l="À apporter">2 000 PO (deux lectures chez Schiubniama, Forêt de Broquir), le Bouclier de Galahaad (Ours des cavernes, Grotte de Far)</td><td data-l="Récompense">3 000 XP, Bouclier de Galahaad niv. 90 (D 30, E 15), 5 potions de vie</td><td data-l="Le bon choix">Retiens la couleur du calice, refuse de payer Lingits. Le bouclier est bon pour la version « plus de PV ».</td></tr><tr id="antique"><td data-l="Fait"><input type="checkbox" class="done" data-k="antique" aria-label="Aventurier secoué / Armure antique faite"></td><td data-l="Quête"><b>16. Aventurier secoué / Armure antique</b><small>niv. 90 · Grasys et Pristina, Bois antiques de Far</small><span class="tag t-mut">à confirmer</span></td><td data-l="À apporter">10 feuilles vertes, 1 bâton d'ent, 4 flacons de cervoise, 2 fromages, 1 viande d'ours, 6 jumbo bass, 2 fioles vides, 1 clé</td><td data-l="Récompense">Pas encore relevée</td><td data-l="Le bon choix">À confirmer en jeu.</td></tr><tr id="siens"><td data-l="Fait"><input type="checkbox" class="done" data-k="siens" aria-label="Sauver les siens faite"></td><td data-l="Quête"><b>17. Sauver les siens</b><small>niv. 70 à 100 · Lohry Distranis, Forêt des bras cassés</small><span class="tag t-mut">à confirmer</span></td><td data-l="À apporter">Pas encore relevé</td><td data-l="Récompense">Pas encore relevée</td><td data-l="Le bon choix">À confirmer en jeu.</td></tr></tbody></table></section>
+<section>
+<h2>Les farms à grouper</h2>
+<p class="sub">Chaque ligne se farme en une fois pour plusieurs quêtes.</p>
+<table class="stack"><thead><tr><th>Objet</th><th>Total</th><th>Pour</th><th>Où</th></tr></thead><tbody>
+<tr><td data-l="Objet"><b>Crâne de sanglier</b></td><td data-l="Total">60</td><td data-l="Pour">Artiste incompris (50), Puissance cachée (10)</td><td data-l="Où">Sangliers, Forêt de Broquir Sud</td></tr><tr><td data-l="Objet"><b>Hure de sanglier</b></td><td data-l="Total">30</td><td data-l="Pour">Charité contre légende (+20 si tu es Exilé)</td><td data-l="Où">Sangliers, Forêt de Broquir Sud</td></tr><tr><td data-l="Objet"><b>Minerai d&#x27;or</b></td><td data-l="Total">114</td><td data-l="Pour">Charité contre légende (79), Pendentif perdu (35)</td><td data-l="Où">Fourmis dorées : Port de Nedmor, grottes de Grimlo</td></tr><tr><td data-l="Objet"><b>Viande fraîche</b></td><td data-l="Total">45</td><td data-l="Pour">L&#x27;affamé (35), Pendentif perdu (10)</td><td data-l="Où">Gobelins des cavernes : Caverne légendaire, grottes de Grimlo</td></tr><tr><td data-l="Objet"><b>Gobelins des cavernes tués</b></td><td data-l="Total">300</td><td data-l="Pour">Concours de chasse</td><td data-l="Où">Les mêmes : farme les viandes pendant le concours</td></tr><tr><td data-l="Objet"><b>Kuo-Toa tués</b></td><td data-l="Total">200</td><td data-l="Pour">Concours de chasse</td><td data-l="Où">Grotte inondée, Abysse humide, Profondeurs, Ancienne mine</td></tr><tr><td data-l="Objet"><b>Araignées filsang tuées</b></td><td data-l="Total">400</td><td data-l="Pour">Concours de chasse, et le morceau de machin</td><td data-l="Où">Forêt enchantée, Marais enchanté, Marais oublié</td></tr>
+</tbody></table>
+</section>
+<section>
+<h2>À sauter</h2>
+<table class="stack"><thead><tr><th>Quête</th><th>Pourquoi</th></tr></thead><tbody>
+<tr><td data-l="Quête"><b>L&#x27;entêté</b></td><td data-l="Pourquoi">Les 41 crânes de yéti tombent sur des cartes niv. 160 pas encore ouvertes. Chaque fois que tu lui reparles sans l&#x27;objet : −3 000 XP.</td></tr><tr><td data-l="Quête"><b>Bave de crapaud et vanité</b></td><td data-l="Pourquoi">Réservée aux renaissants.</td></tr><tr><td data-l="Quête"><b>La forge pour les nuls et les mineurs alcooliques</b></td><td data-l="Pourquoi">Récompense inconnue et déroulé perdu.</td></tr><tr><td data-l="Quête"><b>Le passage de la faille</b></td><td data-l="Pourquoi">Événement du serveur (niv. 70, Corridor de Far ruiné) : la compétence Couper du bois. Utile seulement si tu veux bûcheronner.</td></tr>
+</tbody></table>
+</section>
+<section>
+<h2>Pour plus tard, après 100</h2>
+<table class="stack"><thead><tr><th>Quête</th><th>Niveau</th><th>Où</th><th>Ce qu'elle demande</th></tr></thead><tbody>
+<tr><td data-l="Quête"><b>Désillusion</b></td><td data-l="Niveau">100</td><td data-l="Où">Far</td><td data-l="Demande">10 bières de chamalla et 50 cœurs de gardien de chaque camp</td></tr><tr><td data-l="Quête"><b>Spectres, pirates et fanatiques</b></td><td data-l="Niveau">100 à 120</td><td data-l="Où">Tuléa</td><td data-l="Demande">Malédictions et sang d&#x27;équipage, âmes de la garde royale</td></tr><tr><td data-l="Quête"><b>Vers une renaissance</b></td><td data-l="Niveau">100 et plus</td><td data-l="Où">Forêt des bras cassés</td><td data-l="Demande">21 000 PO et des cœurs de gardiens : la quête de la renaissance</td></tr>
+</tbody></table>
+</section>
+<section>
+<h2>Ce que ce guide ne sait pas</h2>
+<ul class="lim">
+<li>L'ordre et les « vaut le détour » sont un avis, pas une donnée : dis-moi ce que tu changerais.</li>
+<li>Les récompenses viennent du Codex des Mercenaires et du wiki. Trois quêtes de niveau 70 à 100 n'ont ni déroulé ni récompense relevés.</li>
+<li>Les passages sont comptés depuis la place de Merulik par le plus court chemin du Codex.</li>
+</ul>
+</section>
+</main>
+<footer><div class="wrap">Sources : le Codex des Mercenaires (quêtes, cartes, trajets) et ali-wiki.app (quêtes de niveau 70 et plus). Relevé le 23 décembre 2026.</div></footer>
+<script>
+{
+const K='atog-quetes',box=[...document.querySelectorAll('.done')];
+let S={};try{S=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
+const upd=()=>{let n=0;box.forEach(b=>{b.checked=!!S[b.dataset.k];b.closest('tr').classList.toggle('ok',b.checked);if(b.checked)n++});document.getElementById('prog').textContent=n?n+' quête'+(n>1?'s':'')+' faite'+(n>1?'s':'')+' sur '+box.length+'.':''};
+box.forEach(b=>b.addEventListener('change',()=>{S[b.dataset.k]=b.checked;try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}upd()}));
+upd();
+}
+</script>
+</body>
+</html>
